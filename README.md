@@ -378,4 +378,4 @@ Full attributions in [CREDITS.md](CREDITS.md).
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Chen Bin.
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Teo Yu Dong.
